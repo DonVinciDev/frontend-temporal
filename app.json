@@ -19,7 +19,7 @@
       },
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyB04y94603mj35_e3hDNsiehHpJ0l2yaZI"
+          "apiKey": ""
         }
       },
       "predictiveBackGestureEnabled": false
